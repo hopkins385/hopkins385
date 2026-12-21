@@ -2,7 +2,7 @@
 
 Engineering lead and AI solution architect with more than a decade of experience in complex, regulated software systems.
 
-I spent about eight years in automotive systems engineering at Ford and Bosch. In safety-critical software, clear requirements are not optional. Today I bring that same discipline to AI: agents are only as reliable as the requirements that guide them.
+I spent about eight years in automotive engineering at Ford and Bosch. In safety-critical software, clear requirements are not optional. Today I bring that same discipline to AI: agents are only as reliable as the requirements that guide them.
 
 My background also includes leading an international engineering team at Bosch, DevOps leadership in a critical-infrastructure environment, and independent full-stack and AI development. I hold a B.Sc. in Electrical Engineering and an MBA from WHU.
 
