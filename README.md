@@ -1,6 +1,16 @@
+<p>
+  <a href="https://svenstadhouders.de">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hopkins385/hopkins385/main/assets/banner-v3-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hopkins385/hopkins385/main/assets/banner-v3-light.webp">
+      <img alt="Sven Stadhouders. Good software is teamwork. I bring people, tech and business together." src="https://raw.githubusercontent.com/hopkins385/hopkins385/main/assets/banner-v3-light.webp" width="1200">
+    </picture>
+  </a>
+</p>
+
 # Hi, I'm Sven 👋
 
-Engineering lead and AI solution architect with more than a decade of experience in complex, regulated software systems.
+I'm an engineer with a background in requirements engineering. Today I run an AI software factory: agents build from a written spec, and nothing ships without my approval.
 
 I spent about eight years in automotive engineering at Ford and Bosch. In safety-critical software, clear requirements are not optional. Today I bring that same discipline to AI: agents are only as reliable as the requirements that guide them.
 
