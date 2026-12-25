@@ -10,7 +10,7 @@
 
 # Hi, I'm Sven 👋
 
-I'm an engineer with a background in requirements engineering. Today I run an AI software factory: agents build from a written spec, and nothing ships without my approval.
+Engineering lead and software architect with a background in requirements engineering. Today I run an AI software factory: agents build from a written spec, and nothing ships without my approval.
 
 I spent about eight years in automotive engineering at Ford and Bosch. In safety-critical software, clear requirements are not optional. Today I bring that same discipline to AI: agents are only as reliable as the requirements that guide them.
 
