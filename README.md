@@ -1,9 +1,9 @@
 <p>
   <a href="https://svenstadhouders.de">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hopkins385/hopkins385/main/assets/banner-v3-dark.webp">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hopkins385/hopkins385/main/assets/banner-v3-light.webp">
-      <img alt="Sven Stadhouders. Good software is teamwork. I bring people, tech and business together." src="https://raw.githubusercontent.com/hopkins385/hopkins385/main/assets/banner-v3-light.webp" width="1200">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hopkins385/hopkins385/main/assets/banner-v9-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hopkins385/hopkins385/main/assets/banner-v9-light.webp">
+      <img alt="Sven Stadhouders. Spec-Driven Software Engineering for the Agentic AI Era." src="https://raw.githubusercontent.com/hopkins385/hopkins385/main/assets/banner-v9-light.webp" width="1200">
     </picture>
   </a>
 </p>
