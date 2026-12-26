@@ -19,10 +19,10 @@ I turn complex requirements into clear specs, and AI agents build working softwa
 ## How I work
 
 - **Clarify first, then build.** A clear requirement saves more time than fast code.
+- **Look at the whole system.** Problems often start where the parts meet, so I check what a change affects.
+- **Build only what's needed.** The simplest solution that meets the spec wins.
 - **Every requirement needs proof.** If you can't test it, it isn't finished.
 - **People decide, machines check.** I approve the important steps, automated checks do the rest.
-- **Simple beats clever.** The obvious solution is usually the right one.
-- **Mind the interfaces.** Technology is rarely the problem. The interfaces are.
 
 ## What I've built
 
